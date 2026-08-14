@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0f172a;
+    color: #f8fafc;
+  }
+}
+
+/* Custom Glassmorphic Card Styling */
+.glass-card {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card-hover {
+  transition: all 0.2s ease-in-out;
+}
+
+.glass-card-hover:hover {
+  background: rgba(30, 41, 59, 0.85);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+/* Lotto Ball 3D Shading Effects */
+.lotto-ball-yellow {
+  background: radial-gradient(circle at 35% 35%, #FFF59D, #FBC400 60%, #D49C00);
+  color: #1E293B;
+  box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(251, 196, 0, 0.35);
+}
+
+.lotto-ball-blue {
+  background: radial-gradient(circle at 35% 35%, #E0F7FA, #69C8F2 60%, #0288D1);
+  color: #FFFFFF;
+  box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(105, 200, 242, 0.35);
+}
+
+.lotto-ball-red {
+  background: radial-gradient(circle at 35% 35%, #FFEBEE, #FF7272 60%, #D32F2F);
+  color: #FFFFFF;
+  box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(255, 114, 114, 0.35);
+}
+
+.lotto-ball-gray {
+  background: radial-gradient(circle at 35% 35%, #F5F5F5, #AAAAAA 60%, #616161);
+  color: #FFFFFF;
+  box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(170, 170, 170, 0.35);
+}
+
+.lotto-ball-green {
+  background: radial-gradient(circle at 35% 35%, #F1F8E9, #B0D840 60%, #689F38);
+  color: #1E293B;
+  box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(176, 216, 64, 0.35);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
